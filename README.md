@@ -1,36 +1,36 @@
 # China Survival Kit
 
-China Survival Kit 是一个面向在华旅行或生活的外国人的“实战型”生存手册，覆盖支付、出行、通信、安全合规等核心主题。仓库内容会自动部署到 GitHub Pages（`https://china-survival-kit.github.io`），方便快速分享。
+China Survival Kit keeps foreigners informed about the practical steps needed to travel or live in China—covering payments, transportation, connectivity, compliance, and more. The repository deploys automatically to GitHub Pages (`https://china-survival-kit.github.io`) for easy sharing.
 
-> 参考源仓库及 Issues 面板：  
-> - Issues 与反馈：<https://github.com/china-survival-kit/china-survival-kit.github.io/issues>  
-> - 仓库主页：<https://github.com/china-survival-kit/china-survival-kit.github.io>
+> Project references  
+> - Issues & discussions: <https://github.com/china-survival-kit/china-survival-kit.github.io/issues>  
+> - Repository home: <https://github.com/china-survival-kit/china-survival-kit.github.io>
 
-## 本地开发
+## Local development
 
-1. 克隆仓库：  
+1. Clone the repository:  
    ```bash
    git clone https://github.com/china-survival-kit/china-survival-kit.github.io.git
    ```
-2. 进入目录后可直接用任意静态服务器预览，例如：  
+2. Serve locally with any static server, for example:  
    ```bash
    cd china-survival-kit.github.io
    python3 -m http.server 4000
    ```
-3. 浏览器访问 `http://localhost:4000` 即可查看最新页面。
+3. Visit `http://localhost:4000` to preview the latest page.
 
-## 内容结构
+## Repository layout
 
-- `index.html`：主页面，包含重点 App、VPN/eSIM、电源适配等提示。
-- `styles.css`：页面样式与响应式布局。
-- `README.md`：开发与贡献说明。
+- `index.html`: main landing page with quick-start info, app list, and travel notes.
+- `styles.css`: visual system and responsive layout for the site.
+- `README.md`: development guide and contribution notes.
 
-## 如何贡献
+## Contributing
 
-- **反馈经验/问题**：通过 [Issue](https://github.com/china-survival-kit/china-survival-kit.github.io/issues) 分享最新流程、坑点或补充信息。
-- **提交修改**：发起 Pull Request，附上变更说明与截图（如涉及页面 UI）。
-- **支持项目**：如果觉得实用，欢迎到 [仓库主页](https://github.com/china-survival-kit/china-survival-kit.github.io) 点 Star，提高曝光度。
+- **Share new info / warn about pitfalls** via [Issues](https://github.com/china-survival-kit/china-survival-kit.github.io/issues) so we can keep the kit current.
+- **Send improvements** with a Pull Request—include a short summary and screenshots if UI is affected.
+- **Support the project** by starring the [repository](https://github.com/china-survival-kit/china-survival-kit.github.io) to boost visibility.
 
-## 许可
+## License
 
-MIT License，详见 `LICENSE`。
+MIT License (see `LICENSE`).
